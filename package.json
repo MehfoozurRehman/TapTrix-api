@@ -4,8 +4,8 @@
   "main": "index.js",
   "license": "MIT",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "nodemon src/index.js"
+    "start": "node initiate && node src/index.js",
+    "dev": "node initiate && nodemon src/index.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
